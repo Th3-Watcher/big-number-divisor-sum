@@ -1,4 +1,5 @@
 import sys
+import sys as _sys
 from math import gcd
 from pathlib import Path
 
@@ -64,7 +65,7 @@ def sigma(n):
     return total
 
 def main():
-    ident = sys.argv[1] if len(sys.argv) > 1 else "0"
+    ident = _sys.argv[1] if len(_sys.argv) > 1 else "0"
     try:
         data = Path(f"/input/{ident}.in").read_text().split()
     except FileNotFoundError:
